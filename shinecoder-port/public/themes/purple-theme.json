@@ -1,0 +1,11 @@
+{
+  "name": "Purple Gradient Theme",
+  "colors": {
+    "primary": "#8B5CF6",
+    "secondary": "#EC4899",
+    "accent": "#D946EF",
+    "background": "#FFFFFF",
+    "text": "#202745"
+  }
+}
+
